@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.font-logo {
+    font-family: "Baloo Bhaina 2", "Noto Sans Bengali", sans-serif;
+}

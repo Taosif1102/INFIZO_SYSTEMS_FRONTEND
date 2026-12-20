@@ -1,0 +1,14 @@
+{
+  "name": "infizo-systems-frontend",
+  "version": "1.0.0",
+  "main": "./html/index.html",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "build:watch": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch --minify"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
