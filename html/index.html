@@ -3,24 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>INFIZO SYSTEMS</title>
+    <title>Infizo Systems | hospital, HR & Business Software in Bangladesh</title>
     <link rel="icon" type="image/png" href="../images/logo-icon-DK.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2:wght@400..800&family=Noto+Sans+Bengali:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2:wght@400..800&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../dist/output.css">
     <!-- Load shared header & drawer logic from external JS (হেডার ও মেনু লজিক) -->
     <script src="../js/layout.js" defer></script>
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .font-display {
+            font-family: 'Inter', 'Baloo Bhaina 2', system-ui, sans-serif;
+        }
+        @keyframes cardBounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        .card-bounce {
+            animation: cardBounce 3.2s ease-in-out infinite;
+        }
+        .card-bounce-delay {
+            animation: cardBounce 3.2s ease-in-out 1.6s infinite;
+        }
+    </style>
 </head>
 
-<body class="bg-white text-[#0f172a]">
+<body class="bg-white text-[#0f172a] font-normal">
 
     <!-- Shared header partial will be injected here -->
     <div id="siteHeader"></div>
 
     <main>
         <!-- HERO SECTION -->
-        <section class="relative w-full overflow-x-clip bg-white pt-8 pb-16 sm:pb-20 lg:pt-16 lg:pb-24">
+        <section class="relative w-full overflow-x-clip bg-white pt-8 pb-14 sm:pb-16 lg:pt-16 lg:pb-20">
 
             <!-- Subtle Grid Pattern & Soft Orange Gradient Background -->
             <div class="absolute inset-0 pointer-events-none opacity-[0.45]"
@@ -29,19 +53,19 @@
 
             <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
 
-                <!-- Left Content: Text & CTA Buttons -->
+                <!-- Left Content: Text, CTA Buttons & Stats -->
                 <div class="lg:col-span-6 flex flex-col items-start space-y-6 sm:space-y-7 z-10">
 
                     <!-- Badge -->
                     <div class="inline-flex items-center gap-2 bg-[#fff1eb] border border-[#fbdcd0] rounded-full px-4 py-1.5">
                         <span class="w-2 h-2 rounded-full bg-[#F05A28] animate-pulse"></span>
-                        <span class="text-[12px] sm:text-[13px] font-semibold uppercase tracking-wider text-[#F05A28] font-sans">
+                        <span class="text-[12px] sm:text-[13px] font-semibold uppercase tracking-wider text-[#F05A28]">
                             Software Company in Dhaka Since 2019
                         </span>
                     </div>
 
                     <!-- Heading -->
-                    <h1 class="text-[38px] sm:text-[54px] lg:text-[58px] font-extrabold text-[#0b132b] leading-[1.12] tracking-tight font-sans">
+                    <h1 class="font-display text-[38px] sm:text-[52px] lg:text-[56px] font-bold text-[#0b132b] leading-[1.12] tracking-[-0.025em]">
                         Software that runs <br class="hidden sm:inline">
                         <span class="text-[#F05A28]">hospitals &amp;</span> <br class="hidden sm:inline">
                         businesses <span class="text-[#0b132b]">smarter.</span>
@@ -64,57 +88,74 @@
                             Explore Products
                         </a>
                     </div>
+
+                    <!-- ================= STATS ROW START ================= -->
+                    <div class="w-full max-w-xl pt-6 mt-2 border-t border-slate-200/80">
+                        <div class="grid grid-cols-3 gap-6 sm:gap-10">
+                            <div>
+                                <p class="text-[12px] sm:text-[13px] font-medium text-[#64748b]">Clients</p>
+                                <p class="font-display text-[28px] sm:text-[32px] font-bold text-[#0f172a] leading-tight mt-0.5 tabular-nums">95+</p>
+                            </div>
+                            <div>
+                                <p class="text-[12px] sm:text-[13px] font-medium text-[#64748b]">Products</p>
+                                <p class="font-display text-[28px] sm:text-[32px] font-bold text-[#0f172a] leading-tight mt-0.5 tabular-nums">7</p>
+                            </div>
+                            <div>
+                                <p class="text-[12px] sm:text-[13px] font-medium text-[#64748b]">Support</p>
+                                <p class="font-display text-[28px] sm:text-[32px] font-bold text-[#0f172a] leading-tight mt-0.5 tabular-nums">24/7</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- ================= STATS ROW END ================= -->
                 </div>
 
-                <!-- Right Content: Graphic Illustration & Floating Cards -->
-                <div class="lg:col-span-6 relative w-full flex justify-center lg:justify-end z-10 mt-6 lg:mt-0">
+                <!-- Right Content: Graphic Illustration & Overlapping Floating Cards -->
+                <div class="lg:col-span-6 relative w-full flex justify-center lg:justify-end z-10 mt-8 lg:mt-0">
 
-                    <div class="relative w-full max-w-[540px]">
+                    <div class="relative w-full max-w-[560px]">
 
-                        <!-- Floating Top Card: Live in ~5 days -->
-                        <div class="sm:absolute sm:-top-5 sm:right-4 mb-3 sm:mb-0 bg-white border border-[#f1f5f9] rounded-2xl shadow-xl shadow-slate-200/80 p-4 flex items-center gap-3 z-30 transition-transform hover:-translate-y-1 w-fit">
-                            <div class="w-9 h-9 rounded-full bg-[#ecfdf5] flex items-center justify-center shrink-0">
+                        <!-- Floating Top-Right Card: Live in ~5 days -->
+                        <div class="card-bounce absolute -top-6 -right-2 sm:-right-8 bg-white/95 backdrop-blur border border-[#e2e8f0] rounded-2xl shadow-xl shadow-slate-300/60 px-4 py-3.5 flex items-center gap-3 z-30">
+                            <div class="w-10 h-10 rounded-xl bg-[#ecfdf5] border border-[#d1fae5] flex items-center justify-center shrink-0">
                                 <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-[#10b981]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
                                 </svg>
                             </div>
                             <div>
-                                <p class="text-[13px] sm:text-[14px] font-bold text-[#0f172a] leading-tight">Live in ~5 days</p>
+                                <p class="text-[13px] sm:text-[14px] font-semibold text-[#0f172a] leading-tight">Live in ~5 days</p>
                                 <p class="text-[11px] text-[#64748b] leading-tight mt-0.5">Install + staff training</p>
                             </div>
                         </div>
 
                         <!-- Main Browser/App Window Card -->
-                        <div class="w-full bg-white border border-[#e2e8f0] rounded-2xl sm:rounded-3xl shadow-2xl shadow-slate-200/90 overflow-hidden relative">
+                        <div class="w-full bg-white border border-[#e2e8f0] rounded-2xl sm:rounded-3xl shadow-2xl shadow-slate-300/50 overflow-hidden relative z-10">
 
                             <!-- Window Header (3 dots) -->
-                            <div class="bg-[#fafafa] border-b border-[#f1f5f9] px-4 sm:px-5 py-3 flex items-center gap-1.5 shrink-0">
+                            <div class="bg-[#fafafa] border-b border-[#f1f5f9] px-4 sm:px-5 py-3 flex items-center gap-2">
                                 <span class="w-3 h-3 rounded-full bg-[#ff5f56]"></span>
                                 <span class="w-3 h-3 rounded-full bg-[#ffbd2e]"></span>
                                 <span class="w-3 h-3 rounded-full bg-[#27c93f]"></span>
                             </div>
 
                             <!-- Illustration Canvas -->
-                            <div class="p-4 sm:p-6 bg-[#fff9f5] relative overflow-hidden flex items-center justify-center">
-                                <img src="../images/banner-mPeMT-1f.png" alt="Software development team collaboration illustration" class="w-full h-auto object-contain max-h-[340px] sm:max-h-[380px]">
-                            </div>
-
-                            <!-- Embedded Lower Card: Lab machine integration -->
-                            <div class="border-t border-[#f1f5f9] bg-white p-4 flex items-center gap-3.5">
-                                <div class="w-10 h-10 rounded-xl bg-[#fff2ed] flex items-center justify-center shrink-0 border border-[#fee2d5]">
-                                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-[#F05A28]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
-                                    </svg>
-                                </div>
-                                <div>
-                                    <p class="text-[14px] font-bold text-[#0f172a] leading-tight">Lab machine integration</p>
-                                    <p class="text-[11px] sm:text-[12px] text-[#64748b] leading-tight mt-0.5">Results straight into reports</p>
-                                </div>
+                            <div class="p-4 sm:p-6 bg-[#fff9f5] flex items-center justify-center">
+                                <img src="../images/banner-mPeMT-1f.png" alt="Software development team collaboration illustration" class="w-full h-auto object-contain max-h-[360px] sm:max-h-[410px]">
                             </div>
 
                         </div>
 
-                        
+                        <!-- Floating Bottom-Left Card: Lab machine integration -->
+                        <div class="card-bounce-delay absolute -bottom-6 -left-2 sm:-left-10 bg-white/95 backdrop-blur border border-[#e2e8f0] rounded-2xl shadow-xl shadow-slate-300/60 px-4 py-3.5 flex items-center gap-3.5 z-30">
+                            <div class="w-10 h-10 rounded-xl bg-[#fff2ed] border border-[#fee2d5] flex items-center justify-center shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-[#F05A28]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-[13px] sm:text-[14px] font-semibold text-[#0f172a] leading-tight">Lab machine integration</p>
+                                <p class="text-[11px] sm:text-[12px] text-[#64748b] leading-tight mt-0.5">Results straight into reports</p>
+                            </div>
+                        </div>
 
                     </div>
 
@@ -130,6 +171,16 @@
                 </svg>
             </a>
         </section>
+
+        <!-- ================= TRUST STRIP SECTION START ================= -->
+        <section class="relative w-full bg-[#fffaf7] border-y border-[#f1e6df] py-4 px-4 text-center">
+            <p class="text-[11px] sm:text-[12px] font-medium uppercase tracking-[0.18em] text-[#64748b]">
+                Trusted by 95+ hospitals, diagnostic centres and businesses
+            </p>
+        </section>
+        <!-- ================= TRUST STRIP SECTION END ================= -->
+
+        <!-- NEXT SECTION: WRITE CLIENT LOGO MARQUEE / GRID HERE -->
     </main>
 
 </body>
